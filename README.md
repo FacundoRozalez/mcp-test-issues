@@ -1,2 +1,2 @@
 # mcp-test-issues
-Repor para prácticas del curso MCP
+Repo para prácticas del curso MCP
